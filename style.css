@@ -1,0 +1,62 @@
+body{
+font-family:Arial;
+margin:0;
+background:#f4f4f4;
+text-align:center;
+}
+
+header{
+background:#2c7be5;
+color:white;
+padding:20px;
+}
+
+section{
+background:white;
+margin:30px auto;
+padding:20px;
+width:80%;
+border-radius:10px;
+}
+
+.carousel img{
+width:100%;
+max-width:600px;
+border-radius:10px;
+}
+
+.buttons{
+margin-top:10px;
+}
+
+button{
+padding:10px 20px;
+margin:5px;
+background:#2c7be5;
+border:none;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1a5edb;
+}
+
+#answers button{
+display:block;
+margin:10px auto;
+width:200px;
+}
+
+@media(max-width:768px){
+
+section{
+width:95%;
+}
+
+button{
+width:90%;
+}
+
+}
